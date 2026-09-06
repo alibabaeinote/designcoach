@@ -137,7 +137,7 @@ function CompassIcon() {
 }
 
 function SiteFooter() {
-  return <footer className="unified-footer"><div className="unified-footer-brand"><strong>Ali Babaei</strong><span>Design coaching · UX consulting · Tehran &amp; remote</span></div><div className="unified-footer-meta"><a href="mailto:alibabaeinote@gmail.com">alibabaeinote@gmail.com</a><nav><a href="https://www.linkedin.com/in/alibabaei" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://dribbble.com/alibabaei" target="_blank" rel="noreferrer">Dribbble</a><a href="https://www.behance.net/alibabaei" target="_blank" rel="noreferrer">Behance</a><a href="https://alibabaei.medium.com" target="_blank" rel="noreferrer">Medium</a></nav><small>© 2026 · All rights reserved</small></div></footer>;
+  return <footer className="unified-footer"><div className="unified-footer-brand"><strong>Ali Babaei</strong><span>Design coaching · UX consulting · Tehran &amp; remote</span></div><div className="unified-footer-meta"><a href="mailto:alibabaeinote@gmail.com">alibabaeinote@gmail.com</a><nav><a href="https://www.linkedin.com/in/ali-babaei" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://dribbble.com/alibabaei" target="_blank" rel="noreferrer">Dribbble</a><a href="https://www.behance.net/alibabaei" target="_blank" rel="noreferrer">Behance</a><a href="https://alibabaei.medium.com" target="_blank" rel="noreferrer">Medium</a></nav><small>© 2026 · All rights reserved</small></div></footer>;
 }
 
 function BrandLogo({ className, alt }) {
